@@ -1,4 +1,4 @@
-# 🌊 Generative Models: Normalizing Flows & Diffusion
+#  Generative Models: Normalizing Flows & Diffusion
 
 ![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
 ![JAX](https://img.shields.io/badge/JAX-0.4+-green.svg)
@@ -8,7 +8,7 @@ From-scratch implementations of **RealNVP Normalizing Flows** and **Denoising Di
 
 ![Model Comparison](results/figures/hero_comparison.png)
 
-## 🎯 Project Overview
+##  Project Overview
 
 This project implements and compares two powerful generative modeling approaches:
 
